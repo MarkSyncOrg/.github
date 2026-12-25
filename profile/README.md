@@ -46,9 +46,10 @@ are, so MarkSync and xBrowserSync clients keep sharing the same syncs and servic
 | [`app-next`](https://github.com/MarkSyncOrg/app-next) | Web extension for Chrome and Firefox. Manifest V3, WXT + TypeScript, no UI framework. Syncs your browser's native bookmarks. |
 | [`pwa`](https://github.com/MarkSyncOrg/pwa) | Installable, offline-capable PWA for iOS and Android. Keeps bookmarks in its own IndexedDB store, so it works where no host bookmark API exists. |
 | [`core`](https://github.com/MarkSyncOrg/core) | Platform-agnostic crypto, API client, bookmark model and sync engine shared by the extension and the PWA. |
+| [`marksync-server`](https://github.com/MarkSyncOrg/marksync-server) | Sync server in Rust, with SQLite or MongoDB storage. Works with MarkSync and xBrowserSync clients. |
 
-The sync backend is the xBrowserSync API. Self-host it with
-[`xbrowsersync/api-docker`](https://github.com/xbrowsersync/api-docker).
+The server implements the xBrowserSync API, so existing
+[xBrowserSync servers](https://github.com/xbrowsersync/api-docker) work too.
 
 ## Status
 
